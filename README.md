@@ -7,7 +7,7 @@ Visual Studioの指定されたソリューション内のプロジェクトに�
 主に .c ファイルのみを抽出しなければならない環境で使用します。
 
 ## 導入方法
-1. 右側の Releases に移動します。
+1. 右側の [Releases](https://github.com/yamatake396/Source-Code-Compressor-for-IBE/releases) に移動します。
 2. 最新バージョンのリリースの sscforibe.bat をクリックしてダウンロードします。
 3. sscforibe.bat をソリューション群があるフォルダに入れます。（パスの例: C:\username\Joron\sscforibe.bat）
 
