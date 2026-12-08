@@ -5,6 +5,7 @@ Visual Studioの指定されたソリューション内のプロジェクトに�
 
 ## 導入方法
 sscforibe.bat をソリューション群があるフォルダに入れます。
+パスの例: C:\username\Joron\sscforibe.bat
 
 ## 実行方法
 1. 導入した sscforibe.bat を実行します。
