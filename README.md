@@ -1,11 +1,15 @@
 # Source Code Compressor for IBE
+> [!WARNING]
+> ※Windows以外では動作しません！
+
 Visual Studioの指定されたソリューション内のプロジェクトにある .c ファイルをzipファイルに圧縮します。
 
 主に .c ファイルのみを抽出しなければならない環境で使用します。
 
 ## 導入方法
-sscforibe.bat をソリューション群があるフォルダに入れます。
-パスの例: C:\username\Joron\sscforibe.bat
+1. 右側の Releases に移動します。
+2. 最新バージョンのリリースの sscforibe.bat をクリックしてダウンロードします。
+3. sscforibe.bat をソリューション群があるフォルダに入れます。（パスの例: C:\username\Joron\sscforibe.bat）
 
 ## 実行方法
 1. 導入した sscforibe.bat を実行します。
