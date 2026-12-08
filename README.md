@@ -10,6 +10,7 @@ Visual Studioの指定されたソリューション内のプロジェクトに�
 1. 右側の [Releases](https://github.com/yamatake396/Source-Code-Compressor-for-IBE/releases) に移動します。
 2. 最新バージョンのリリースの sscforibe.bat をクリックしてダウンロードします。
 3. sscforibe.bat をソリューション群があるフォルダに入れます。（パスの例: C:\username\Joron\sscforibe.bat）
+4. お好みでショートカットを作成します。
 
 ## 実行方法
 1. 導入した sscforibe.bat を実行します。
